@@ -1,0 +1,5 @@
+block 1 hash: 000000024209d9c582ab80eca66b289d5b27ce22b1be3009276fb0f74acf1bb5 height: 1 tx: 1
+tx 26b0b0dc5f4ba818c06766aa6350fb511ef9aecd85dca3cb90733eecb9c04a5e vin: 1 vout: 2
+  n=0 value=2500000.0 type=witness_v0_keyhash address=bcg1qmhamhwgtfu4u0j0gfp06ndelq9v38j9sztrths
+  n=1 value=0.0 type=nulldata address=None
+totaal outputs waarde: 2500000.0

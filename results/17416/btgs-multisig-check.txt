@@ -1,0 +1,48 @@
+BTGS MULTISIG (P2WSH) CHECK (read-only)
+========================================================================
+Chain tip 17416. Showing P2WSH addresses that received at least 10,000 BTGS.
+
+bcg1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqnmxfsvxdead
+  first seen block 9591   received 1,000,000   balance now 1,000,000
+  never spent -> its script is NOT visible on chain yet (owners must show it)
+
+bcg1q0ytzhngvf6ma8a4vvlmnk6xjthzl7qzdnhr2sk2vq5a0jdlnqaeqzyyp4c
+  first seen block 11520   received 500,000   balance now 0
+  spent 1 time(s), first at block 13955 (tx 38d912bb7438d30a...)
+  script type: multisig
+  >>> 2-of-3 multisig. Keys in it:
+      key 022ccdd5ae395bcc6775...  = GT8jPmJzwggSX9BThtXtABjnter5yQqtwr / bcg1qvhnsqhaypknjvuk35csu384w2vtap836tvgspy
+      key 025a3f08ad31605832ac...  = GWmWE8LDYkRP7g4phQhaDsUTRR8RBpAts2 / bcg1q3hpuwcwffq5w5gmhwjznxk93g5d55355ledgz7
+      key 0396284f1a50cd336d42...  = GYKGjBTyiTqzqPecoAfMf2z3B6GMNLAsx8 / bcg1qn67ly6ktr6knfxx59f05jsxrg2jrx3eq4v5rrz
+
+bcg1qt5zvj253cnkscpj5083dvy7u5z48gfear8ahyhjs7pm8vuhj26wschq62e
+  first seen block 13955   received 497,999.99999448   balance now 0
+  spent 1 time(s), first at block 15228 (tx 4d80165782d8bd8e...)
+  script type: multisig
+  >>> 2-of-3 multisig. Keys in it:
+      key 03196e24758e26fe0388...  = GX36YNgwEihTfWX8YXH3fR5uyEPQNLsvxx / bcg1qjzm2nfqrpk5fmt0dhnwl40dxaff6sauhwwe3pe
+      key 03a545ad3570cfab361e...  = GXpUV47JVPNidbCSvg7nmHSMLXvKLYUgP8 / bcg1qn99m9fxg74gcwamk6d7rj3v4y4sz0uhlftja6t
+      key 03dbfc72a5332f42b683...  = GNuX5SJDTfiYdEjd18EF6NMyphMisgobcp / bcg1qx7rv7kyxvhnss2am67drg0d3sefzk5dky4fynk
+
+bcg1q5ancr5f3ycg82443x3qfhmud747lf6zs3atmm690auh775n2nc5q8dlggr
+  first seen block 15228   received 497,009.99998896   balance now 0
+  spent 1 time(s), first at block 15300 (tx 093548d77d39d7eb...)
+  script type: multisig
+  >>> 2-of-3 multisig. Keys in it:
+      key 020233b58911909e07e3...  = GbeT3Ve2Vs7QzekjY9wpwYWmqxHUoaCeYt / bcg1qcdrdddjsvw2zdnaee8lwn5yresceulqr0n93sf
+      key 024c8db6028f600945d7...  = GJ4te3CGADQpwC68PkEv3SopKJRJgy5zQh / bcg1qqfe7clca7897szksfmdvskuv43930ymclhvfry
+      key 0280f99f5b3ce14ec9ce...  = GVQjU8aJ62UX5HdeEhE1B6ukfjZfxBGdbd / bcg1q0mwl3fycjzaa3lxqfgtexwx826uu48c0whzl6h
+
+bcg1qqaku7929gq6jfx0tktenyhsqcllc84m64xlscccv2r0al6ee2h3shaersd
+  first seen block 15300   received 495,009.99998344   balance now 0
+  spent 1 time(s), first at block 15550 (tx 131fa489b608eff4...)
+  script type: multisig
+  >>> 2-of-3 multisig. Keys in it:
+      key 021c74107e17ae11d613...  = GeAwEfqqhtbcgszgk7sDb1PYFr2bfJMABX / bcg1qmma35mq490wsuuuum6lew0dm008zegl0c688e3
+      key 03009ae2c7e24ba80e1a...  = GSeTeqyp9BaxFwQQH35To72Dknt7QpnkZA / bcg1qvz8rwfmmg58yygh3fwudqmvlfq4phxy9pdwhm0
+      key 0326fe5b9265d89588b9...  = GRzyUpb9QRRtWdp7wpzBu7YhgCv463YkSs / bcg1qt9m5atadkufzveaya0pu9sgu0jst99t5wrtjms
+
+bcg1qc247txpphd8matdk66nc0sywp9pzs5fqjpzjylu7p0hhn76stm0qft4838
+  first seen block 15550   received 424,009.99997792   balance now 424,009.99997792
+  never spent -> its script is NOT visible on chain yet (owners must show it)
+

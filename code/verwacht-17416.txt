@@ -1,0 +1,21 @@
+# Waarden die de node zelf gaf voor hoogte 17416 (gettxoutsetinfo muhash 17416,
+# gemeten 30 nov 2026, zie results/17416/node/). Niet berekend door btgs-check.
+
+utxo_height=17416
+
+# txouts, total_amount (3.370.750,00000000 BTGS), bogosize
+utxo_txouts=14955
+utxo_total_sats=337075000000000
+utxo_bogosize=1091253
+
+# muhash (gettxoutsetinfo muhash 17416): hash over elke output afzonderlijk, met hoogte en coinbase-vlag
+utxo_muhash=ee8a2d4b0d12e7fc434a7f5c5ba54a714028bb52bf89edbedd97f65bc577df51
+
+# De regels: som van de subsidies van blok 1 tot en met 17416 =
+# 2.500.000 + 50 x (17416 - 1) BTGS (de uitgifteregels van de node).
+utxo_supply_van_de_regels_sats=337075000000000
+
+# Afgeleid uit total_unspendable_amount = 50 (alleen het genesis-subsidie, geen
+# OP_RETURN-waarde en geen niet-geclaimde beloning): er is niets verloren gegaan.
+utxo_unspendable_sats=0
+utxo_unclaimed_sats=0

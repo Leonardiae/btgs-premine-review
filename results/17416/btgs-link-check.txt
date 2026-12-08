@@ -1,0 +1,69 @@
+BTGS LINK CHECK: #1 miner -> premine (read-only)
+========================================================================
+#1 miner wallet : GJL5JDjNHi6jG8MnUim87G... (201 addrs) [#1 MINER, big wallet 201 addrs - maybe exchange/pool]  mined 270,050.05645573 BTGS
+Top feeder      : GfZ6M3k48ERZ7vPq5UHwTJ... (229 addrs) [TOP PREMINE FEEDER, PREMINE PATH, big wallet 229 addrs - maybe exchange/pool]  fed 414,457.71055918 BTGS into the premine path
+
+Direct transfers #1 miner -> top feeder : 1,330.8373 BTGS (first at block 7617)
+Direct transfers #1 miner -> any premine-path wallet : 91,396.9099 BTGS
+
+MONEY FLOW PATHS #1 miner -> top feeder (up to 4 wallet hops)
+------------------------------------------------------------------------
+  1 hop(s), smallest step 1,330.8373 BTGS:
+     GJL5JDjNHi6jG8MnUim87G... (201 addrs) [#1 MINER, big wallet 201 addrs - maybe exchange/pool]
+       --1,330.8373 BTGS (from block 7617)-->
+     GfZ6M3k48ERZ7vPq5UHwTJ... (229 addrs) [TOP PREMINE FEEDER, PREMINE PATH, big wallet 229 addrs - maybe exchange/pool]
+  2 hop(s), smallest step 32,005 BTGS:
+     GJL5JDjNHi6jG8MnUim87G... (201 addrs) [#1 MINER, big wallet 201 addrs - maybe exchange/pool]
+       --90,066.0726 BTGS (from block 428)-->
+     bcg1q2rnj3q9wu9pxe4zlv... (14 addrs) [PREMINE PATH]
+       --32,005 BTGS (from block 8398)-->
+     GfZ6M3k48ERZ7vPq5UHwTJ... (229 addrs) [TOP PREMINE FEEDER, PREMINE PATH, big wallet 229 addrs - maybe exchange/pool]
+  2 hop(s), smallest step 24,999.9998149 BTGS:
+     GJL5JDjNHi6jG8MnUim87G... (201 addrs) [#1 MINER, big wallet 201 addrs - maybe exchange/pool]
+       --30,674.0006 BTGS (from block 2133)-->
+     bcg1q4yd55h658nprunhyq... (4 addrs)
+       --24,999.9998149 BTGS (from block 7382)-->
+     GfZ6M3k48ERZ7vPq5UHwTJ... (229 addrs) [TOP PREMINE FEEDER, PREMINE PATH, big wallet 229 addrs - maybe exchange/pool]
+  2 hop(s), smallest step 19,316.2933 BTGS:
+     GJL5JDjNHi6jG8MnUim87G... (201 addrs) [#1 MINER, big wallet 201 addrs - maybe exchange/pool]
+       --19,316.2933 BTGS (from block 2260)-->
+     bcg1q4a2txjj76vatepj57... (3 addrs)
+       --19,335 BTGS (from block 7491)-->
+     GfZ6M3k48ERZ7vPq5UHwTJ... (229 addrs) [TOP PREMINE FEEDER, PREMINE PATH, big wallet 229 addrs - maybe exchange/pool]
+  2 hop(s), smallest step 2,000 BTGS:
+     GJL5JDjNHi6jG8MnUim87G... (201 addrs) [#1 MINER, big wallet 201 addrs - maybe exchange/pool]
+       --16,613.6531 BTGS (from block 2940)-->
+     bcg1q2d6kqgs79llfc2rvw... (10 addrs)
+       --2,000 BTGS (from block 7381)-->
+     GfZ6M3k48ERZ7vPq5UHwTJ... (229 addrs) [TOP PREMINE FEEDER, PREMINE PATH, big wallet 229 addrs - maybe exchange/pool]
+
+WHERE THE #1 MINER SENT ITS COINS (top 12 receiving wallets)
+------------------------------------------------------------------------
+       90,066.0726 BTGS -> bcg1q2rnj3q9wu9pxe4zlv... (14 addrs) [PREMINE PATH]  (first at block 428)
+       48,461.0008 BTGS -> GLcE3oYivYpnZcVKQyKTxA... (1 addrs)  (first at block 3624)
+       30,674.0006 BTGS -> bcg1q4yd55h658nprunhyq... (4 addrs)  (first at block 2133)
+       19,316.2933 BTGS -> bcg1q4a2txjj76vatepj57... (3 addrs)  (first at block 2260)
+       16,613.6531 BTGS -> bcg1q2d6kqgs79llfc2rvw... (10 addrs)  (first at block 2940)
+        6,958.0003 BTGS -> bcg1q0hna5ukezjksaqlvt... (1 addrs)  (first at block 3384)
+        5,635.0002 BTGS -> bcg1q6arvcq9q54uyptcdg... (1 addrs)  (first at block 4165)
+        5,368.6073 BTGS -> GMKKXJnkhoakKgogrpiQpQ... (10 addrs)  (first at block 428)
+        4,781.1586 BTGS -> bcg1q2zcev95fvm04fswzq... (4 addrs)  (first at block 2360)
+        3,470.2882 BTGS -> GZSsmm1WGZCRa74K1Tp115... (1 addrs)  (first at block 3464)
+        3,391.0728 BTGS -> bcg1q0rfp06ej30pnzdhz0... (2 addrs)  (first at block 5184)
+             2,989 BTGS -> bcg1q8vuxpxcdmmmhnv389... (1 addrs)  (first at block 2664)
+
+WHERE THE TOP FEEDER GOT ITS COINS (top 12 sending wallets)
+------------------------------------------------------------------------
+           400,000 BTGS <- bcg1qy6sgln2hw7hpapn4k... (1 addrs) [PREMINE PATH]  (first at block 13472)
+  104,999.99993626 BTGS <- bcg1q4n7ehe4r9dtuvjurz... (2 addrs)  (first at block 15891)
+     98,499.001452 BTGS <- GUpdLj7538c1ZpKCkZR5cR... (93 addrs)  (first at block 7988)
+            65,000 BTGS <- GWw5UtcFAQTs8bR4oPZLBv... (1 addrs) [PREMINE PATH]  (first at block 9182)
+   53,460.29106139 BTGS <- bcg1qe0rgfm0lqusqks3t0... (3 addrs)  (first at block 11456)
+   51,499.99975592 BTGS <- bcg1q377x4t6p0z0nw0ahh... (8 addrs)  (first at block 7381)
+            50,000 BTGS <- bcg1pcqa5psqkl6rgqgdc6... (2 addrs) [PREMINE PATH]  (first at block 9666)
+            45,000 BTGS <- bcg1qqhru3uentkmlhsjdn... (1 addrs)  (first at block 15497)
+   44,901.71243879 BTGS <- bcg1q0kd2e2t877quggret... (98 addrs) [PREMINE PATH]  (first at block 7390)
+   41,142.32662848 BTGS <- GVtPoahQPfyyFLt27s3xUJ... (85 addrs)  (first at block 8221)
+            32,005 BTGS <- bcg1q2rnj3q9wu9pxe4zlv... (14 addrs) [PREMINE PATH]  (first at block 8398)
+            25,000 BTGS <- bcg1qxe7lkp3mec3w53vfh... (1 addrs) [PREMINE PATH]  (first at block 9886)
+  (feeder also mined 5,226.55032117 BTGS itself)

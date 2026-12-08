@@ -1,0 +1,29 @@
+# Regels die btgs-analyse moet geven; de waarden komen uit de uitvoer van de community-scripts
+# (results/17416/btgs-*.txt), zodat de nagebouwde analyses hun getallen reproduceren.
+# Formaat: onderdeel|regel (letterlijk, als deel van een uitvoerregel)
+
+# btgs-premine-follow.txt
+premine|Total peeled to 62 recipients: 650,505.40275968 BTGS
+premine|Coins from OTHER sources mixed in along the way: 1,029,062.91836595 BTGS
+premine|stappen=120 takken=10 samenvoegingen=3 big_splits=0 eindpunten=7
+premine|som van de eindpunten (nog onuitgegeven): 2,426,772.31326849 BTGS
+
+# btgs-miners.txt
+premine|Coins fed into premine-path transactions from other wallets: 577,277.71687007 BTGS
+miners|#1 mined 270,050.05645573 BTGS in 5401 blocks; eerste blok 251, laatste blok 17176
+miners|5032 van 5399 = 93.2%
+
+# btgs-link-check.txt
+links|(201 addrs)  mined 270,050.05645573 BTGS
+links|(229 addrs)  fed 414,457.71055918 BTGS into the premine path
+links|Direct transfers #1 miner -> top feeder : 1,330.8373 BTGS (first at block 7617)
+links|Direct transfers #1 miner -> any premine-path wallet : 91,396.9099 BTGS
+
+# btgs-vesting-model.txt (afgerond: 1,745,831 en 1,624,919)
+exclude|Left out (--exclude + burn): 1,745,831.22002891 BTGS
+exclude|in 849 wallets
+exclude|Exempt wallets (--exempt):   474,806.23868064 BTGS
+
+# btgs-snapshot-report.txt (label "holds premine coins", trace-hops 50)
+taint|Premine-derived coins still unspent: 1,997,692.25698985 BTGS across 202 addresses
+taint|top 25 van de holders: 19 met het label "holds premine coins", 2 met het label FROZEN

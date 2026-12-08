@@ -1,0 +1,138 @@
+BTGS WALLET CLUSTER ANALYSIS (read-only)
+========================================================================
+Method: addresses spent together as inputs of one transaction = same wallet.
+Chain tip 17416.  Mined after block 1: 870,750.23383502 BTGS.  Supply in UTXO: 3,370,750 BTGS
+
+WALLET A - the wallet that held the premine (strong link)
+------------------------------------------------------------------------
+  addresses: 1   balance now: 0 BTGS   mined: 50 BTGS in 1 blocks (0.0% of all mined)
+    bcg1qmhamhwgtfu4u0j0gfp06ndelq9v38j9sztrths                    bal                0  mined             50
+
+WALLETS ON THE PREMINE PATH but not linked to wallet A by inputs (medium link)
+------------------------------------------------------------------------
+  wallet bcg1q2rnj3q9wu9pxe4z...    14 addrs  bal                0  mined              0  biggest: bcg1q2rnj3q9wu9pxe4zlv6pl5kn2gamrmnv3zv3yck (0)
+  wallet bcg1qar9vh3dppfyep9a...     3 addrs  bal                0  mined              0  biggest: bcg1qar9vh3dppfyep9axt0p0m4lgjzzz0hvsxkgsw7 (0)
+  wallet bcg1qx9d0qnwah0qgs9f...     1 addrs  bal                0  mined              0  biggest: bcg1qx9d0qnwah0qgs9f56ctargtky30kpa9w74ek0g (0)
+  wallet bcg1qnpr2tv43d3gusps...     1 addrs  bal                0  mined              0  biggest: bcg1qnpr2tv43d3guspsz693jftyxl3vmqfs3k24g4r (0)
+  wallet bcg1qfz7atyp279agzas...     3 addrs  bal                0  mined              0  biggest: bcg1qfz7atyp279agzas28pfexv2fy5y7wqtl4mnsqw (0)
+  wallet bcg1qnq7hlqyzlzfrnjr...     1 addrs  bal                0  mined              0  biggest: bcg1qnq7hlqyzlzfrnjruaya6aw2m83s666z4wa058j (0)
+  wallet GR2BEzewoeqV9hc8niyq...     1 addrs  bal                0  mined              0  biggest: GR2BEzewoeqV9hc8niyq6nd9fFKwMs2Lbu (0)
+  wallet bcg1q79wzs40ufmya3n9...     1 addrs  bal                0  mined              0  biggest: bcg1q79wzs40ufmya3n9j7ld9frtd47ztddyhuc09vd (0)
+  wallet bcg1qtdwwjg6vlne6hwg...     1 addrs  bal                0  mined              0  biggest: bcg1qtdwwjg6vlne6hwglq2jpp9xp4603de00j5r6st (0)
+  wallet bcg1qp3ex20ep42adef6...     1 addrs  bal                0  mined              0  biggest: bcg1qp3ex20ep42adef63x6h8kmz7zamc2zl82pegfg (0)
+  wallet bcg1q4n4sksxtpg5yfcm...     2 addrs  bal                0  mined              0  biggest: bcg1q4n4sksxtpg5yfcmwsufvfcfrgtnev359lskg8z (0)
+  wallet bcg1q0fzz8jw7azxt8dl...     1 addrs  bal                0  mined              0  biggest: bcg1q0fzz8jw7azxt8dle9ntrdc3m4e9gsmhgjr5g9k (0)
+  wallet GR688oDH2WvETS53pmCg...     1 addrs  bal                0  mined              0  biggest: GR688oDH2WvETS53pmCgV9AozriSjiYYG8 (0)
+  wallet bcg1q7tqeyk6t5nluv9f...     1 addrs  bal                0  mined              0  biggest: bcg1q7tqeyk6t5nluv9f7ksf7f0kvjzu64kt0gtcddg (0)
+  wallet GcowzcxdynduGcfr8Hcf...     1 addrs  bal                0  mined              0  biggest: GcowzcxdynduGcfr8Hcf9w1hgCDsc6WVmj (0)
+  wallet GgxSkwM2gkwVNjf9F3LZ...     1 addrs  bal                0  mined              0  biggest: GgxSkwM2gkwVNjf9F3LZwA16sj5Cdj11BR (0)
+  wallet bcg1qcqc8z9pdkuv5lyq...     1 addrs  bal                0  mined              0  biggest: bcg1qcqc8z9pdkuv5lyqrvwuqn2ljev2qsuds4sj3zu (0)
+  wallet bcg1qfzrk6qxekjxyj4l...     1 addrs  bal                0  mined              0  biggest: bcg1qfzrk6qxekjxyj4lx6szvxp7kh2807j4q72ax3y (0)
+  wallet bcg1q9znqs3qqhz6aa4a...     2 addrs  bal                0  mined              0  biggest: bcg1q9znqs3qqhz6aa4apc24mtntkcxg9grtvuxgtu6 (0)
+  wallet bcg1qsvufvca6nu7e500...     1 addrs  bal                0  mined              0  biggest: bcg1qsvufvca6nu7e500z0ne8c6ad59ad8y7juj3zg8 (0)
+  wallet bcg1qkg302wglu7hpwng...     1 addrs  bal                0  mined              0  biggest: bcg1qkg302wglu7hpwng8asa3tcmkppg2a2x9y076qu (0)
+  wallet bcg1qd93d6xuh3sr5745...     1 addrs  bal                0  mined              0  biggest: bcg1qd93d6xuh3sr5745u540sykl9hneyelq42zfgh9 (0)
+  wallet bcg1qtreu9klzgucdtxv...     1 addrs  bal                0  mined              0  biggest: bcg1qtreu9klzgucdtxvlujzkl8j866dzarfxsfh27v (0)
+  wallet bcg1qgns7r8tes02srh6...     2 addrs  bal                0  mined              0  biggest: bcg1qgns7r8tes02srh6ss6qh8pe9jh7zweh2h40w5p (0)
+  wallet bcg1qa2uphhns7pumu35...     1 addrs  bal                0  mined              0  biggest: bcg1qa2uphhns7pumu35w8976yj8hxx4y6l6gg98scf (0)
+  wallet bcg1qc289sakfcz69u90...     1 addrs  bal                0  mined              0  biggest: bcg1qc289sakfcz69u90m32fkqnux3rvz9p2cxduzdr (0)
+  wallet bcg1qp0ljmg73hm4jasq...     1 addrs  bal                0  mined              0  biggest: bcg1qp0ljmg73hm4jasqh4nzfwqg8pnl4pkhwkmzegr (0)
+  wallet bcg1qch9fpjlctgljqh8...     1 addrs  bal                0  mined              0  biggest: bcg1qch9fpjlctgljqh8vexrcz0zwuhcv22prd92zv3 (0)
+  wallet bcg1q2r5u4hw8h6ymqvx...     1 addrs  bal                0  mined              0  biggest: bcg1q2r5u4hw8h6ymqvx90hmmjlwvyy92c7wl0h7gw7 (0)
+  wallet bcg1qp6d8gk6dnzjdrpt...     1 addrs  bal                0  mined              0  biggest: bcg1qp6d8gk6dnzjdrptu2m6tf2m34xnlsl5m4qn6mh (0)
+  wallet bcg1qkr37fxc605hhwtv...     1 addrs  bal                0  mined              0  biggest: bcg1qkr37fxc605hhwtv6e6h758s50725sxd6us9k97 (0)
+  wallet bcg1q5952t578h46l7yz...     1 addrs  bal                0  mined              0  biggest: bcg1q5952t578h46l7yzh5umkxtnpmqejvpd8rmvn8k (0)
+  wallet bcg1qgkyu0ppvnepnuz7...     1 addrs  bal                0  mined              0  biggest: bcg1qgkyu0ppvnepnuz7jg2t85h3xc4fmrr3jeek48d (0)
+  wallet bcg1qxnw42vj6ydea9u4...     1 addrs  bal                0  mined              0  biggest: bcg1qxnw42vj6ydea9u48cpx3zfn666m7y8a39nr2wu (0)
+  wallet bcg1q22n7vqmu29rzthj...     1 addrs  bal                0  mined              0  biggest: bcg1q22n7vqmu29rzthjvxvv33ut2htyc7jedqe5n5j (0)
+  wallet GWw5UtcFAQTs8bR4oPZL...     1 addrs  bal                0  mined              0  biggest: GWw5UtcFAQTs8bR4oPZLBvoqxBsjf1Bhbx (0)
+  wallet bcg1qj0axayevmytevq4...     1 addrs  bal                0  mined              0  biggest: bcg1qj0axayevmytevq4edk4eajxd9y0v0ren68l3cf (0)
+  wallet bcg1qalte7r6lw43wgjw...     1 addrs  bal                0  mined              0  biggest: bcg1qalte7r6lw43wgjwcseaza0k4wa424f7fte72f7 (0)
+  wallet bcg1q3kyyh3vl2ats22f...     1 addrs  bal                0  mined              0  biggest: bcg1q3kyyh3vl2ats22fdkkr9cadwttuhkynqczrzpd (0)
+  wallet GbLTfhAiz3h8dukrEdoW...     1 addrs  bal                0  mined              0  biggest: GbLTfhAiz3h8dukrEdoWrFScN1vSxMXDP3 (0)
+  wallet GTqRHGRVTdsGkv57x22J...     1 addrs  bal                0  mined              0  biggest: GTqRHGRVTdsGkv57x22J9obApGqdjXsfu8 (0)
+  wallet bcg1qtp4u0ms6klr9ajd...     1 addrs  bal                0  mined              0  biggest: bcg1qtp4u0ms6klr9ajdcnetagp0qut7f7uv0tywj4m (0)
+  wallet bcg1q8dta8x24kpt90cm...     2 addrs  bal                0  mined              0  biggest: bcg1q8dta8x24kpt90cmqfygk8l44wl49ujk77p4crz (0)
+  wallet bcg1qrg5a0zsjsa4d728...     1 addrs  bal                0  mined              0  biggest: bcg1qrg5a0zsjsa4d7287t54jm9lpwfgv3k9j7mex3y (0)
+  wallet bcg1q9lzy4egx5ezn0mx...     1 addrs  bal                0  mined              0  biggest: bcg1q9lzy4egx5ezn0mxm5hux57w2vjjhjd8w5dpfhx (0)
+  wallet bcg1qyjq4fznut44dd23...     1 addrs  bal                0  mined              0  biggest: bcg1qyjq4fznut44dd23alzuvsyp7w540y33ly4yzrn (0)
+  wallet bcg1qyme469xgnemzefr...     1 addrs  bal                0  mined              0  biggest: bcg1qyme469xgnemzefr3xekquasq9fmr0wky7s8gxz (0)
+  wallet bcg1qp762538jtcrf37w...     1 addrs  bal                0  mined              0  biggest: bcg1qp762538jtcrf37wpvuwxnfu535ddm0z6mk6qga (0)
+  wallet GVsCCazgcF9dKGoWGQTW...     1 addrs  bal                0  mined              0  biggest: GVsCCazgcF9dKGoWGQTWBaxA66i9ED2Yjr (0)
+  wallet bcg1q8wldpe3ck65cj9t...     1 addrs  bal                0  mined              0  biggest: bcg1q8wldpe3ck65cj9tamd9tn2m2zxqk6zuulu8wms (0)
+  wallet bcg1qm8vckn9tafjllya...     1 addrs  bal                0  mined              0  biggest: bcg1qm8vckn9tafjllya90v53mtdem0f8ctwnylunet (0)
+  wallet GaCymPAdhcCfnog6NFGE...     1 addrs  bal                0  mined              0  biggest: GaCymPAdhcCfnog6NFGEST7wD1jXNHeXMz (0)
+  wallet bcg1pcqa5psqkl6rgqgd...     2 addrs  bal                0  mined              0  biggest: bcg1pcqa5psqkl6rgqgdc6sg2hdax2khy7ynwdvps8gvz0a4cf2hmrg6q5e2lv7 (0)
+  wallet bcg1qn58avh7fnydpz42...     1 addrs  bal                0  mined              0  biggest: bcg1qn58avh7fnydpz42n7mw04vupkzk9nassrl73em (0)
+  wallet bcg1q2xygk0g3dawva34...     1 addrs  bal                0  mined              0  biggest: bcg1q2xygk0g3dawva34v3x5n999ha8nah497gj87z2 (0)
+  wallet bcg1qvexfhupmusf7gra...     1 addrs  bal                0  mined              0  biggest: bcg1qvexfhupmusf7gra32apv5khj4pwhwskaz2z9n2 (0)
+  wallet bcg1qhty8wevavtq9ucq...     1 addrs  bal                0  mined              0  biggest: bcg1qhty8wevavtq9ucqvzkm6e9d6xh0g7tsaegjyey (0)
+  wallet bcg1q7w4l2quhplgg6pf...     1 addrs  bal                0  mined              0  biggest: bcg1q7w4l2quhplgg6pfnfku899dc995py49t74tldj (0)
+  wallet bcg1qpemltw2kxrqv80r...     1 addrs  bal                0  mined              0  biggest: bcg1qpemltw2kxrqv80rqufs4672s9qp9pqjxfntf3d (0)
+  wallet bcg1pc3tlhu8zncjeap0...     2 addrs  bal                0  mined              0  biggest: bcg1pc3tlhu8zncjeap08kp5f4p6r4q40k9nnu4t0du44lnc5ahzta3nq77h8ve (0)
+  wallet bcg1q2l62wfrxajmlnzx...     3 addrs  bal                0  mined              0  biggest: bcg1q2l62wfrxajmlnzxxk74pmafqftvj898vtn83cn (0)
+  wallet bcg1qwtfshz29hvr2w02...     1 addrs  bal                0  mined              0  biggest: bcg1qwtfshz29hvr2w02gvq3gjnnxhqj7yjczd43x9e (0)
+  wallet GbYS154wwEyYmcz8o7rJ...     1 addrs  bal                0  mined              0  biggest: GbYS154wwEyYmcz8o7rJpVNrAhBTDfY7ei (0)
+  wallet GL3QenMACjMyrWKgiSyi...     1 addrs  bal                0  mined              0  biggest: GL3QenMACjMyrWKgiSyiLmdrWfY54evRBM (0)
+  wallet bcg1q3wzgjf7z8jw6nu8...     1 addrs  bal                0  mined              0  biggest: bcg1q3wzgjf7z8jw6nu879y097hwn3hp83jus35syy6 (0)
+  wallet bcg1qnnwxamuj3m77pqs...     1 addrs  bal                0  mined              0  biggest: bcg1qnnwxamuj3m77pqswh475ldn99y2szsl5049ju5 (0)
+  wallet bcg1pvr27jat6vrf0e4f...     1 addrs  bal                0  mined              0  biggest: bcg1pvr27jat6vrf0e4fgcv0mat90uxamjjqsxuv4zg0y7ukfxfjjw4jstwuy7e (0)
+  wallet GgSfFUn1bcvvVCia2Q7G...     1 addrs  bal                0  mined              0  biggest: GgSfFUn1bcvvVCia2Q7GpaKxexez2QS4xE (0)
+  wallet Gbv7AahGccDF2ruRuQpG...     1 addrs  bal                0  mined              0  biggest: Gbv7AahGccDF2ruRuQpG7ewv2upUSxgpXw (0)
+  wallet Gb5cEqzeLqzYaQhgfHNk...     1 addrs  bal                0  mined              0  biggest: Gb5cEqzeLqzYaQhgfHNkDqfr13VWFwrx5r (0)
+  wallet bcg1qy6sgln2hw7hpapn...     1 addrs  bal                0  mined              0  biggest: bcg1qy6sgln2hw7hpapn4kef0lzv2tzhhu7y5ddnvry (0)
+  wallet GfZ6M3k48ERZ7vPq5UHw...   229 addrs  bal  64,432.51219682  mined 5,226.55032117  biggest: bcg1q7njy4p624qu98lwzu8updwdsj7p78j30zj92w7 (45,000)
+  wallet GdxxPEkrGvHUHfHf5ttn...     1 addrs  bal                0  mined              0  biggest: GdxxPEkrGvHUHfHf5ttn2j7wctNJ3D9WuE (0)
+  wallet bcg1q4n7ehe4r9dtuvju...     2 addrs  bal 356,597.62176457  mined              0  biggest: bcg1q4n7ehe4r9dtuvjurz7q6mh5xtcplj8ysy4scaa (356,597.62176457)
+  total: balance 421,030.13396139 BTGS, mined 5,226.55032117 BTGS
+
+TOP 15 WALLETS ON THE CHAIN (by balance now)
+------------------------------------------------------------------------
+   1.    1 addrs  bal        1,000,000 (29.67%)  mined              0 (0 blk)
+        biggest address: bcg1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqnmxfsvxdead  FROZEN/BURN
+   2.    1 addrs  bal 424,009.99997792 (12.58%)  mined              0 (0 blk)
+        biggest address: bcg1qc247txpphd8matdk66nc0sywp9pzs5fqjpzjylu7p0hhn76stm0qft4838
+   3.    1 addrs  bal 410,373.72648382 (12.17%)  mined              0 (0 blk)
+        biggest address: bcg1q9hzm2pwh72evlzenx2ka8l7804gcxrxc0ge09c
+   4.    2 addrs  bal 356,597.62176457 (10.58%)  mined              0 (0 blk)  <- on premine path
+        biggest address: bcg1q4n7ehe4r9dtuvjurz7q6mh5xtcplj8ysy4scaa
+   5.    1 addrs  bal 269,222.19769842 ( 7.99%)  mined              0 (0 blk)
+        biggest address: GYcEKCsBURScGnegzQpVRALB3DHEm6au3D  FROZEN/BURN
+   6.    1 addrs  bal  78,612.99769545 ( 2.33%)  mined              0 (0 blk)
+        biggest address: bcg1q0tlr4pntzqj63phj067fns56p5j935208e9req
+   7.  229 addrs  bal  64,432.51219682 ( 1.91%)  mined 5,226.55032117 (105 blk)  <- on premine path
+        biggest address: bcg1q7njy4p624qu98lwzu8updwdsj7p78j30zj92w7
+   8.    1 addrs  bal  53,620.89330484 ( 1.59%)  mined              0 (0 blk)
+        biggest address: bcg1qdn6aqlfk89pjhe6x38ps6yrls5zdmc0rg37ur3
+   9.    1 addrs  bal      53,361.0008 ( 1.58%)  mined              0 (0 blk)
+        biggest address: GLcE3oYivYpnZcVKQyKTxA7ioCzoxnEmTr
+  10.    1 addrs  bal  52,599.02235257 ( 1.56%)  mined              0 (0 blk)
+        biggest address: GS4ruzv2WEUKGpRQFirYoBBarKoei25CDF
+  11.    1 addrs  bal     41,765.18709 ( 1.24%)  mined              0 (0 blk)
+        biggest address: GTLSQUNbJfakrsNYY4qHYv43QqJmMo7dDY
+  12.    1 addrs  bal  38,314.59620642 ( 1.14%)  mined              0 (0 blk)
+        biggest address: bcg1qqhru3uentkmlhsjdndentnsumht3smdh8zfe4y
+  13.    1 addrs  bal  34,436.91804054 ( 1.02%)  mined              0 (0 blk)
+        biggest address: bcg1q0krz39c6mvjrcej2gggt44eld84uevl34clwvc
+  14.    1 addrs  bal  32,688.85799588 ( 0.97%)  mined              0 (0 blk)
+        biggest address: bcg1q5qlktshze57s4q2s8hw7l6w3pyap9zm37ltgrk
+  15.    1 addrs  bal      31,805.1161 ( 0.94%)  mined              0 (0 blk)
+        biggest address: GeQwhBdzfxsbRjL2VyWQHJD2EkuJwyRh5u
+
+TOP 15 MINING WALLETS (all-time)
+------------------------------------------------------------------------
+   1. mined 270,050.05645573 ( 31.0%) in   5401 blocks  bal now     100.00000227  201 addrs
+   2. mined 165,950.02754282 ( 19.1%) in   3319 blocks  bal now   1,350.00067018  1374 addrs
+   3. mined 110,850.01819477 ( 12.7%) in   2217 blocks  bal now                0  93 addrs
+   4. mined 90,650.03586593 ( 10.4%) in   1813 blocks  bal now   2,900.00032635  108 addrs
+   5. mined 53,450.03389676 (  6.1%) in   1069 blocks  bal now   6,600.00417163  85 addrs
+   6. mined  49,550.004592 (  5.7%) in    991 blocks  bal now                0  6 addrs
+   7. mined 18,900.02273051 (  2.2%) in    378 blocks  bal now  18,900.02273051  1 addrs
+   8. mined 15,850.00121271 (  1.8%) in    317 blocks  bal now  15,850.00121271  1 addrs
+   9. mined 11,750.00017858 (  1.3%) in    235 blocks  bal now            181.5  10 addrs
+  10. mined 10,430.50102481 (  1.2%) in    209 blocks  bal now           4.3642  98 addrs
+  11. mined 8,950.00113501 (  1.0%) in    179 blocks  bal now                0  2 addrs
+  12. mined 7,550.00049201 (  0.9%) in    151 blocks  bal now     900.00012859  13 addrs
+  13. mined 6,979.50071679 (  0.8%) in    141 blocks  bal now                0  93 addrs
+  14. mined 6,250.01180897 (  0.7%) in    125 blocks  bal now     401.00001807  1 addrs
+  15. mined 5,500.00098604 (  0.6%) in    110 blocks  bal now                0  13 addrs

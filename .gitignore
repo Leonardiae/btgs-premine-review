@@ -1,0 +1,13 @@
+data/
+code/btgs-check
+code/btgs-check-san
+code/btgs-analyse
+code/test_units
+code/verify.out
+code/verify-balances.csv
+code/verify-own.sorted
+code/verify-ref.sorted
+code/verify-analyse-*.out
+code/verify-pack-*.out
+code/inputs/*.txt
+*.cookie

@@ -1,0 +1,93 @@
+BTGS SNAPSHOT ANALYSIS (read-only)
+============================================================
+Chain tip analysed : 17416
+UTXO total (script): 3,370,750 BTGS
+UTXO total (expected): 3,370,750 BTGS   OK - matches
+Unspent outputs    : 14,955
+Holders (balance>0): 863
+
+BY ADDRESS TYPE
+------------------------------------------------------------
+  SegWit bcg1q... (P2WPKH)             1,445,302.69329141 BTGS     667 holders  [maps automatically]
+  P2WSH (script / multisig)            1,424,252.50189415 BTGS       7 holders  [needs move/claim]
+  Legacy G... (P2PKH)                    494,507.11323344 BTGS     168 holders  [maps automatically]
+  P2SH (script / multisig)                 6,034.17500774 BTGS      15 holders  [needs move/claim]
+  Taproot bcg1p...                           653.51657326 BTGS       6 holders  [needs move/claim]
+
+  Maps automatically (same key) : 1,939,809.80652485 BTGS (57.55%)
+  Needs move/claim first        : 1,430,940.19347515 BTGS (42.45%)
+
+DISTRIBUTION
+------------------------------------------------------------
+           0 -          1 BTGS :    283 holders             88.06701622 BTGS
+           1 -        100 BTGS :    346 holders         11,019.85848275 BTGS
+         100 -      1,000 BTGS :    138 holders         47,219.57816197 BTGS
+       1,000 -     10,000 BTGS :     72 holders        203,690.32147275 BTGS
+      10,000 -    100,000 BTGS :     19 holders        648,528.62894158 BTGS
+     100,000 -  1,000,000 BTGS :      4 holders      1,460,203.54592473 BTGS
+   1,000,000 -          ∞ BTGS :      1 holders               1,000,000 BTGS
+
+TOP 25 HOLDERS
+------------------------------------------------------------
+   1. bcg1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqnmxfsvxdead            1,000,000  29.67%  P2WSH (script / multisig)  <- FROZEN
+   2. bcg1qc247txpphd8matdk66nc0sywp9pzs5fqjpzjylu7p0hhn76stm0qft4838     424,009.99997792  12.58%  P2WSH (script / multisig)  <- holds premine coins
+   3. bcg1q9hzm2pwh72evlzenx2ka8l7804gcxrxc0ge09c                        410,373.72648382  12.17%  SegWit bcg1q... (P2WPKH)  <- holds premine coins
+   4. bcg1q4n7ehe4r9dtuvjurz7q6mh5xtcplj8ysy4scaa                        356,597.62176457  10.58%  SegWit bcg1q... (P2WPKH)  <- holds premine coins
+   5. GYcEKCsBURScGnegzQpVRALB3DHEm6au3D                                 269,222.19769842   7.99%  Legacy G... (P2PKH)  <- FROZEN
+   6. bcg1q0tlr4pntzqj63phj067fns56p5j935208e9req                         78,612.99769545   2.33%  SegWit bcg1q... (P2WPKH)  <- holds premine coins
+   7. bcg1qdn6aqlfk89pjhe6x38ps6yrls5zdmc0rg37ur3                         53,620.89330484   1.59%  SegWit bcg1q... (P2WPKH)  <- holds premine coins
+   8. GLcE3oYivYpnZcVKQyKTxA7ioCzoxnEmTr                                      53,361.0008   1.58%  Legacy G... (P2PKH)
+   9. GS4ruzv2WEUKGpRQFirYoBBarKoei25CDF                                  52,599.02235257   1.56%  Legacy G... (P2PKH)  <- holds premine coins
+  10. bcg1q7njy4p624qu98lwzu8updwdsj7p78j30zj92w7                                  45,000   1.34%  SegWit bcg1q... (P2WPKH)  <- holds premine coins
+  11. GTLSQUNbJfakrsNYY4qHYv43QqJmMo7dDY                                     41,765.18709   1.24%  Legacy G... (P2PKH)  <- holds premine coins
+  12. bcg1qqhru3uentkmlhsjdndentnsumht3smdh8zfe4y                         38,314.59620642   1.14%  SegWit bcg1q... (P2WPKH)  <- holds premine coins
+  13. bcg1q0krz39c6mvjrcej2gggt44eld84uevl34clwvc                         34,436.91804054   1.02%  SegWit bcg1q... (P2WPKH)  <- holds premine coins
+  14. bcg1q5qlktshze57s4q2s8hw7l6w3pyap9zm37ltgrk                         32,688.85799588   0.97%  SegWit bcg1q... (P2WPKH)  <- holds premine coins
+  15. GeQwhBdzfxsbRjL2VyWQHJD2EkuJwyRh5u                                      31,805.1161   0.94%  Legacy G... (P2PKH)
+  16. bcg1ql3w4tx3qzje9gmc3m2x5qmnhf2ekmjlpm2d2rz                         30,855.01249536   0.92%  SegWit bcg1q... (P2WPKH)  <- holds premine coins
+  17. bcg1q7wtu3298tf2wwqrmdd4x4exkzzs8r4acv7fjjl                         30,045.73525741   0.89%  SegWit bcg1q... (P2WPKH)  <- holds premine coins
+  18. bcg1qlvkc9qmaererfcamawcw3lgpdemkyww2rpq2l5                           22,792.454734   0.68%  SegWit bcg1q... (P2WPKH)  <- holds premine coins
+  19. bcg1q7amm99v2h8a0zt8uwuevqwqfrsm0pj34nc8vut                         21,464.49144564   0.64%  SegWit bcg1q... (P2WPKH)  <- holds premine coins
+  20. bcg1q45pdzs9e04fge53x0ve89n9xfd2dr3fgw5vsnh                         20,115.85865219   0.60%  SegWit bcg1q... (P2WPKH)  <- holds premine coins
+  21. bcg1qh4tapfrs62q0ztduhsqqkwk4walclwl32w2rvt                         18,900.02273051   0.56%  SegWit bcg1q... (P2WPKH)
+  22. bcg1qh3306swvar5h39nam6ts8qmzrxjl25pxuzsqux                         16,144.46282806   0.48%  SegWit bcg1q... (P2WPKH)  <- holds premine coins
+  23. bcg1qweakl6evjtaxg460p6qjwy2tgyjjks3hzxv9ks                         15,850.00121271   0.47%  SegWit bcg1q... (P2WPKH)
+  24. bcg1q4z73075u07hnqdfjlfhh97ffr5xqlccjxyz8tm                                  10,156   0.30%  SegWit bcg1q... (P2WPKH)  <- holds premine coins
+  25. bcg1qgms5rza7fhwe3jtga4pjzf29wua3vchfqezqft                          9,068.14996453   0.27%  SegWit bcg1q... (P2WPKH)  <- holds premine coins
+
+PREMINE (block 1 coinbase)
+------------------------------------------------------------
+  output 0: 2,500,000 BTGS -> bcg1qmhamhwgtfu4u0j0gfp06ndelq9v38j9sztrths  [spent in 373ccad7397d148ed5a8ed80162e00762488cca6588fe9b07b540ae3838ced95]
+  Followed forward up to 50 transaction hops.
+  Premine-derived coins still unspent: 1,997,692.25698985 BTGS across 202 addresses
+  (Coins mixed with other funds count fully here - upper bound, not exact.)
+    bcg1qc247txpphd8matdk66nc0sywp9pzs5fqjpzjylu7p0hhn76stm0qft4838     424,009.99997792
+    bcg1q9hzm2pwh72evlzenx2ka8l7804gcxrxc0ge09c                        410,373.72648382
+    bcg1q4n7ehe4r9dtuvjurz7q6mh5xtcplj8ysy4scaa                        326,171.59122992
+    GYcEKCsBURScGnegzQpVRALB3DHEm6au3D                                 269,222.19769842  <- FROZEN
+    bcg1q0tlr4pntzqj63phj067fns56p5j935208e9req                              71,856.855
+    bcg1qdn6aqlfk89pjhe6x38ps6yrls5zdmc0rg37ur3                         53,620.89330484
+    GS4ruzv2WEUKGpRQFirYoBBarKoei25CDF                                  52,599.02235257
+    bcg1q7njy4p624qu98lwzu8updwdsj7p78j30zj92w7                                  45,000
+    GTLSQUNbJfakrsNYY4qHYv43QqJmMo7dDY                                     41,765.18709
+    bcg1qqhru3uentkmlhsjdndentnsumht3smdh8zfe4y                         38,133.99999642
+    bcg1q0krz39c6mvjrcej2gggt44eld84uevl34clwvc                         34,436.91804054
+    bcg1q7wtu3298tf2wwqrmdd4x4exkzzs8r4acv7fjjl                         29,599.78521982
+    bcg1qlvkc9qmaererfcamawcw3lgpdemkyww2rpq2l5                           22,792.454734
+    bcg1q45pdzs9e04fge53x0ve89n9xfd2dr3fgw5vsnh                         20,115.85865219
+    bcg1ql3w4tx3qzje9gmc3m2x5qmnhf2ekmjlpm2d2rz                           19,346.381611
+    bcg1qh3306swvar5h39nam6ts8qmzrxjl25pxuzsqux                         16,144.46282806
+    bcg1q7amm99v2h8a0zt8uwuevqwqfrsm0pj34nc8vut                         11,972.14729442
+    bcg1q4z73075u07hnqdfjlfhh97ffr5xqlccjxyz8tm                                  10,156
+    bcg1qgms5rza7fhwe3jtga4pjzf29wua3vchfqezqft                          9,068.14996453
+    bcg1q8xjtdq8p5x38cha0uvvl0vlfrufms8kmqphtfg                          6,220.22506188
+    bcg1qldvrkxl626qqzgpcz64td2lnr53fxnrp3e639t                          6,025.46428296
+    bcg1q3q7gmau9ztuezcz2dnghxn20zq4tuy6hjewwqm                          5,999.99998248
+    bcg1qv97mj7x4g64e7v2hsdjaz2cuudhrl00rq7jc8h                           5,997.8808558
+    bcg1q74zg83na3glzy5fj2uerpufd9gpzyvyf5ptwy0                          4,828.63268779
+    bcg1q934xd9x0vh393qszfc563nwxxcyw5u6verlfdf                            3,193.656106
+
+FROZEN ADDRESSES
+------------------------------------------------------------
+  bcg1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqnmxfsvxdead  1,000,000 BTGS  (burn (P2WSH vanity))
+  GYcEKCsBURScGnegzQpVRALB3DHEm6au3D  269,222.19769842 BTGS  (frozen by consensus at 13874 (P2PKH, not a provable burn))

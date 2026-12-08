@@ -1,0 +1,53 @@
+BTGS TOP MINERS - TIMING & LINK TO PREMINE (read-only)
+========================================================================
+Chain launch: block 2 at 2026-03-31 21:38.  Tip 17416 at 2026-10-19 10:16
+Coins fed into premine-path transactions from other wallets: 577,277.71687007 BTGS
+
+#1  mined 270,050.05645573 BTGS in 5401 blocks
+    first block 251 (2026-04-01 19:18)   last block 17176 (2026-10-03 09:21)
+    blocks per 1000-block range: 1-1000:746  1001-2000:1000  2001-3000:999  3001-4000:1000  4001-5000:990  5001-6000:384  6001-7000:25  7001-8000:56  8001-9000:2  9001-10000:42  10001-11000:7  11001-12000:30  13001-14000:23  14001-15000:5  15001-16000:86  16001-17000:4  17001-18000:2
+    share of blocks 2-5400 mined by this wallet: 93.2%
+    coins this wallet sent INTO premine-path transactions: 0 BTGS
+
+#2  mined 165,950.02754282 BTGS in 3319 blocks
+    first block 5296 (2026-04-03 23:26)   last block 17415 (2026-10-19 08:25)
+    blocks per 1000-block range: 5001-6000:519  6001-7000:898  7001-8000:342  8001-9000:272  9001-10000:201  10001-11000:1  11001-12000:121  12001-13000:9  13001-14000:203  14001-15000:207  15001-16000:464  16001-17000:11  17001-18000:71
+    share of blocks 2-5400 mined by this wallet: 1.9%
+    coins this wallet sent INTO premine-path transactions: 0 BTGS
+
+#3  mined 110,850.01819477 BTGS in 2217 blocks
+    first block 7647 (2026-04-27 17:32)   last block 16897 (2026-09-29 17:48)
+    blocks per 1000-block range: 7001-8000:63  8001-9000:431  9001-10000:185  10001-11000:368  11001-12000:189  12001-13000:113  13001-14000:31  14001-15000:457  15001-16000:11  16001-17000:369
+    share of blocks 2-5400 mined by this wallet: 0.0%
+    coins this wallet sent INTO premine-path transactions: 0 BTGS
+
+#4  mined 90,650.03586593 BTGS in 1813 blocks
+    first block 7207 (2026-04-18 14:47)   last block 17414 (2026-10-18 19:44)
+    blocks per 1000-block range: 7001-8000:257  8001-9000:38  9001-10000:199  10001-11000:315  11001-12000:204  12001-13000:4  13001-14000:212  14001-15000:83  15001-16000:244  16001-17000:106  17001-18000:151
+    share of blocks 2-5400 mined by this wallet: 0.0%
+    coins this wallet sent INTO premine-path transactions: 0 BTGS
+
+#5  mined 53,450.03389676 BTGS in 1069 blocks
+    first block 7596 (2026-04-27 05:24)   last block 17365 (2026-10-14 17:21)
+    blocks per 1000-block range: 7001-8000:1  8001-9000:166  9001-10000:10  10001-11000:244  11001-12000:22  12001-13000:215  13001-14000:55  14001-15000:148  15001-16000:13  16001-17000:194  17001-18000:1
+    share of blocks 2-5400 mined by this wallet: 0.0%
+    coins this wallet sent INTO premine-path transactions: 0 BTGS
+
+#6  mined 49,550.004592 BTGS in 991 blocks
+    first block 9301 (2026-05-05 17:39)   last block 15887 (2026-09-12 03:01)
+    blocks per 1000-block range: 9001-10000:89  10001-11000:14  11001-12000:82  12001-13000:635  13001-14000:137  15001-16000:34
+    share of blocks 2-5400 mined by this wallet: 0.0%
+    coins this wallet sent INTO premine-path transactions: 0 BTGS
+
+WALLETS THAT FED COINS INTO THE PREMINE PATH (top 10)
+------------------------------------------------------------------------
+  GfZ6M3k48ERZ7vPq5UHwTJeD...  fed 414,457.71055918 BTGS   this wallet mined 5,250.00050635 BTGS
+  bcg1q2rnj3q9wu9pxe4zlv6p...  fed   80,154.2299492 BTGS   this wallet mined 0 BTGS
+  bcg1q0kd2e2t877quggretqd...  fed  63,301.11279343 BTGS   this wallet mined 10,450.00102562 BTGS
+  GYcEKCsBURScGnegzQpVRALB...  fed  16,855.28489012 BTGS   this wallet mined 0 BTGS
+  bcg1qfz7atyp279agzas28pf...  fed   1,278.99245103 BTGS   this wallet mined 0 BTGS
+  bcg1q4n4sksxtpg5yfcmwsuf...  fed     449.99999859 BTGS   this wallet mined 0 BTGS
+  bcg1q03gezfa3lkwa60ujucd...  fed     220.59983835 BTGS   this wallet mined 0 BTGS
+  bcg1qlamf47hvkg8wdl75m6m...  fed     153.49999755 BTGS   this wallet mined 0 BTGS
+  bcg1q2l62wfrxajmlnzxxk74...  fed     114.00006228 BTGS   this wallet mined 0 BTGS
+  bcg1q5vtmd3y0mkjj9ycwstg...  fed      79.69999552 BTGS   this wallet mined 0 BTGS
